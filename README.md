@@ -122,6 +122,7 @@
 | [3501-maximize-active-section-with-trade-ii](https://github.com/soumik7484-art/DSA/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/soumik7484-art/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/soumik7484-art/DSA/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/soumik7484-art/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -251,6 +252,7 @@
 | [0011-container-with-most-water](https://github.com/soumik7484-art/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/soumik7484-art/DSA/tree/master/0015-3sum) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/soumik7484-art/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3884-first-matching-character-from-both-ends](https://github.com/soumik7484-art/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Nim Game
 |  |
 | ------- |
