@@ -122,11 +122,13 @@
 | [3501-maximize-active-section-with-trade-ii](https://github.com/soumik7484-art/DSA/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/soumik7484-art/DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/soumik7484-art/DSA/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/soumik7484-art/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/soumik7484-art/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/soumik7484-art/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/soumik7484-art/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -150,6 +152,7 @@
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/soumik7484-art/DSA/tree/master/1260-shift-2d-grid) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/soumik7484-art/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
 |  |
 | ------- |
