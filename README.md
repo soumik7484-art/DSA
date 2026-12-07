@@ -114,6 +114,7 @@
 | [0013-roman-to-integer](https://github.com/soumik7484-art/DSA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/soumik7484-art/DSA/tree/master/0014-longest-common-prefix) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/soumik7484-art/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soumik7484-art/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/soumik7484-art/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/soumik7484-art/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/soumik7484-art/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -136,6 +137,7 @@
 | [0011-container-with-most-water](https://github.com/soumik7484-art/DSA/tree/master/0011-container-with-most-water) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/soumik7484-art/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2029-stone-game-ix](https://github.com/soumik7484-art/DSA/tree/master/2029-stone-game-ix) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soumik7484-art/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/soumik7484-art/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/soumik7484-art/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/soumik7484-art/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -198,6 +200,7 @@
 | [1140-stone-game-ii](https://github.com/soumik7484-art/DSA/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/soumik7484-art/DSA/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/soumik7484-art/DSA/tree/master/1510-stone-game-iv) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soumik7484-art/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/soumik7484-art/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/soumik7484-art/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Game Theory
