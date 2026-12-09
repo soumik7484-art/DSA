@@ -19,6 +19,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/soumik7484-art/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/soumik7484-art/DSA/tree/master/2029-stone-game-ix) |
 | [2097-valid-arrangement-of-pairs](https://github.com/soumik7484-art/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2301-match-substring-after-replacement](https://github.com/soumik7484-art/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/soumik7484-art/DSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/soumik7484-art/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3312-sorted-gcd-pair-queries](https://github.com/soumik7484-art/DSA/tree/master/3312-sorted-gcd-pair-queries) |
@@ -35,6 +36,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/soumik7484-art/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/soumik7484-art/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/soumik7484-art/DSA/tree/master/0013-roman-to-integer) |
+| [2301-match-substring-after-replacement](https://github.com/soumik7484-art/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/soumik7484-art/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/soumik7484-art/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/soumik7484-art/DSA/tree/master/3312-sorted-gcd-pair-queries) |
@@ -115,6 +117,7 @@
 | [0014-longest-common-prefix](https://github.com/soumik7484-art/DSA/tree/master/0014-longest-common-prefix) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/soumik7484-art/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soumik7484-art/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/soumik7484-art/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/soumik7484-art/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/soumik7484-art/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/soumik7484-art/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -295,4 +298,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/soumik7484-art/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/soumik7484-art/DSA/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
