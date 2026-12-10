@@ -19,6 +19,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/soumik7484-art/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/soumik7484-art/DSA/tree/master/2029-stone-game-ix) |
 | [2097-valid-arrangement-of-pairs](https://github.com/soumik7484-art/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/soumik7484-art/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/soumik7484-art/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/soumik7484-art/DSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/soumik7484-art/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -36,6 +37,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/soumik7484-art/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/soumik7484-art/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/soumik7484-art/DSA/tree/master/0013-roman-to-integer) |
+| [2295-replace-elements-in-an-array](https://github.com/soumik7484-art/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/soumik7484-art/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/soumik7484-art/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/soumik7484-art/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -158,6 +160,7 @@
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/soumik7484-art/DSA/tree/master/1260-shift-2d-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/soumik7484-art/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/soumik7484-art/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
 |  |
