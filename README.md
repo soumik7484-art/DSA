@@ -16,6 +16,7 @@
 | [1260-shift-2d-grid](https://github.com/soumik7484-art/DSA/tree/master/1260-shift-2d-grid) |
 | [1406-stone-game-iii](https://github.com/soumik7484-art/DSA/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/soumik7484-art/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/soumik7484-art/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/soumik7484-art/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/soumik7484-art/DSA/tree/master/2029-stone-game-ix) |
 | [2097-valid-arrangement-of-pairs](https://github.com/soumik7484-art/DSA/tree/master/2097-valid-arrangement-of-pairs) |
@@ -120,6 +121,7 @@
 | [0013-roman-to-integer](https://github.com/soumik7484-art/DSA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/soumik7484-art/DSA/tree/master/0014-longest-common-prefix) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/soumik7484-art/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/soumik7484-art/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/soumik7484-art/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/soumik7484-art/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/soumik7484-art/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -270,6 +272,7 @@
 | [0005-longest-palindromic-substring](https://github.com/soumik7484-art/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/soumik7484-art/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/soumik7484-art/DSA/tree/master/0015-3sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/soumik7484-art/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/soumik7484-art/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/soumik7484-art/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Nim Game
